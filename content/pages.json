@@ -1,0 +1,325 @@
+{
+  "home": {
+    "eyebrow": "Houston, Texas &middot; Est. December 10, 2018",
+    "subLines": [
+      "One label. Houston, Texas.",
+      "One roster. No filler.",
+      "The truth, in black and white."
+    ],
+    "ctaMusic": "Hear the music",
+    "ctaMembers": "The members door",
+    "roomsEyebrow": "The house",
+    "roomsHeadA": "Pick a ",
+    "roomsHeadEm": "room.",
+    "roomsLede": "Nothing else lives on this page. Each door is its own room, the way Benjamin asked for it.",
+    "rooms": [
+      {
+        "n": "I",
+        "title": "The Empire",
+        "blurb": "Houston, founded 2018.",
+        "href": "empire.html"
+      },
+      {
+        "n": "II",
+        "title": "Featured Artists",
+        "blurb": "The roster, and the names beside it.",
+        "href": "artists.html"
+      },
+      {
+        "n": "III",
+        "title": "The Music",
+        "blurb": "HeartCheck, the videos, the streams.",
+        "href": "music.html"
+      },
+      {
+        "n": "IV",
+        "title": "Members",
+        "blurb": "The CD is the door.",
+        "href": "members.html"
+      },
+      {
+        "n": "V",
+        "title": "The Family Line",
+        "blurb": "The tee and the hoodie.",
+        "href": "shop.html"
+      },
+      {
+        "n": "VI",
+        "title": "The Line",
+        "blurb": "Booking, press, one inbox.",
+        "href": "contact.html"
+      }
+    ]
+  },
+  "empire": {
+    "eyebrow": "I &mdash; The Empire",
+    "headA": "Built in black<br>and ",
+    "headEm": "white.",
+    "ledes": [
+      "Houston. Founded December 10, 2018.",
+      "A roster we would stake our name on.",
+      "Every record cut in-house. Nothing padded."
+    ],
+    "credit": "First out: <em>All About Me</em> &mdash; Benjamin Flow$ with BeatKing. Then <em>HeartCheck</em>.",
+    "facts": [
+      {
+        "b": "2018",
+        "s": "Founded in Houston"
+      },
+      {
+        "b": "01",
+        "s": "Album, HeartCheck"
+      },
+      {
+        "b": "TX",
+        "s": "Internationally connected"
+      }
+    ],
+    "img": "assets/img/about-group.jpg",
+    "alt": "The Black &amp; White Empire roster photographed in a Houston studio.",
+    "caption": "The Empire, Houston &mdash; the family photo",
+    "storyHead": "The short of it",
+    "story": [
+      "Black &amp; White Empire &amp; Entertainment is an independent record label out of Houston, Texas, founded December 10, 2018, by Benjamin Flow$.",
+      "The label carries two artists &mdash; Benjamin Flow$ and Slitface &mdash; and works with a long list of features and collaborators, all of it under one roof.",
+      "First out was the debut single, <em>All About Me</em>, Benjamin Flow$ with BeatKing. Then came <em>HeartCheck</em>, the album &mdash; a piece of his heart, and everything he went through to make his words the absolute truth."
+    ]
+  },
+  "artists": {
+    "eyebrow": "II &mdash; Featured Artists",
+    "headA": "Featured<br>",
+    "headEm": "artists.",
+    "lede": "Two artists on the label. Beyond them, this room is open: the singers, players, beatmakers and video names the Empire works with, all under one roof.",
+    "labelTier": "On the label",
+    "featuresTier": "Features &amp; collaborators",
+    "workedTier": "Worked with",
+    "workedIntro": "In Benjamin's own text, the names he sent over.",
+    "workedText": "Black &amp; White Empire has worked with some of the biggest names in entertainment Slim Thug, Baby Bash, SPM, Billy Cook, Cory &ldquo; Funky Fingaz &ldquo;, Lil Mario, Tommy G of Lyfestyl, Cedric The Entertainer, Juan Villarreal, Rick Ross, Mystikal, Yaya Mayweather, Freedom Fighters, Michael &ldquo;5000&rdquo; Watts, Lil Young, Rasheed, Information Society, Kyle Cook of Matchbox Twenty, Paul McDonald from American Idol, BSimone, DJ Shante, 93.7 the Beat, 97.9 the Box, DJ Carmen Santiago, Ronnie Spencer, Ronnetta Spencer, OG Ron C, BeatKing, Lil Keke, Spice 1, Young Bleed, Zig Zag of NB Ridaz, Pyrexx, Big Gemini, Juan Gotti, Carolyn Rodriguez, Guardian, award winning producers GhetoRancho, El Padron, ProProphecy, SlitFace, Silencio, Mr Pert, Romie Walker, Keonna Long, Symeon Montgomery, Tre D 80, and so many more."
+  },
+  "music": {
+    "eyebrow": "III &mdash; The Music",
+    "headA": "Everything out<br>",
+    "headEm": "right now.",
+    "trailer": {
+      "yt": "v1Z5UPdV53s",
+      "img": "assets/img/heartcheck-trailer.jpg",
+      "alt": "HeartCheck music video trailer by Benjamin Flow$, featuring Keonna.",
+      "cap": "HeartCheck &mdash; official trailer &middot; feat. Keonna",
+      "label": "Play the HeartCheck music video trailer"
+    },
+    "albumRole": "The album",
+    "albumTitle": "HeartCheck",
+    "albumBlurb": "The debut album from Benjamin Flow$, led by <em>&ldquo;All About Me&rdquo;</em> featuring BeatKing. Recorded in Houston, engineered in-house, released on the Empire's own name.",
+    "spotifyId": "1NVniol7monsqt38zCZTOD",
+    "spotifyUrl": "https://open.spotify.com/artist/1NVniol7monsqt38zCZTOD",
+    "tracks": [
+      {
+        "t": "All About Me &mdash; feat. BeatKing",
+        "m": "Debut single"
+      },
+      {
+        "t": "HeartCheck &mdash; feat. Keonna",
+        "m": "Album"
+      },
+      {
+        "t": "Family",
+        "m": "Official video"
+      }
+    ],
+    "videosHead": "Official videos",
+    "videos": [
+      {
+        "yt": "Xaab41oiL20",
+        "img": "assets/img/all-about-me.jpg",
+        "alt": "All About Me, the music video from Benjamin Flow$ featuring BeatKing.",
+        "cap": "All About Me &middot; feat. BeatKing",
+        "label": "Play All About Me by Benjamin Flow$ featuring BeatKing"
+      },
+      {
+        "yt": "5sWneXQCBcY",
+        "img": "assets/img/family.jpg",
+        "alt": "Family, the official music video by Benjamin Flow$.",
+        "cap": "Family &middot; official video",
+        "label": "Play Family by Benjamin Flow$"
+      },
+      {
+        "yt": "S2cJsxldhHM",
+        "img": "assets/img/cocaine.jpg",
+        "alt": "Cocaine, the video by Benjamin Flow$.",
+        "cap": "Cocaine",
+        "label": "Play Cocaine by Benjamin Flow$"
+      },
+      {
+        "yt": "XwOeJPlSmaA",
+        "img": "assets/img/soldiers.jpg",
+        "alt": "Soldiers, featuring Lil' Keke, Spice 1, Romie Walker, Mr Pert, Young Bleed and Slitface.",
+        "cap": "Soldiers &middot; feat. Lil' Keke, Spice 1",
+        "label": "Play Soldiers by Benjamin Flow$, featuring Lil' Keke, Spice 1 and more"
+      },
+      {
+        "yt": "WxSZ5PYvX3E",
+        "img": "assets/img/my-fans.jpg",
+        "alt": "My Fans, the video by Benjamin Flow$.",
+        "cap": "My Fans",
+        "label": "Play My Fans by Benjamin Flow$"
+      }
+    ],
+    "channelUrl": "https://www.youtube.com/@BlackWhiteEmpire",
+    "channelKicker": "The channel",
+    "channelLabel": "Every upload &rarr;",
+    "chips": [
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@BlackWhiteEmpire"
+      },
+      {
+        "label": "Spotify &mdash; Benjamin Flow$",
+        "href": "https://open.spotify.com/artist/1NVniol7monsqt38zCZTOD"
+      },
+      {
+        "label": "Booking &amp; press",
+        "href": "mailto:contact@blackandwhiteempire.com?subject=Booking"
+      }
+    ]
+  },
+  "shop": {
+    "eyebrow": "V &mdash; The Family Line",
+    "headA": "Wear the ",
+    "headEm": "name.",
+    "products": [
+      {
+        "name": "Family Tee",
+        "price": "$20",
+        "priceNote": "+ shipping",
+        "fine": "Black or white. Sizes S to 4XL.",
+        "img": "assets/img/shirts.jpg",
+        "alt": "Benjamin Flow$ Family t-shirt in black and white.",
+        "buttonId": "427UT6MRL8KWQ",
+        "buyLabel": "Buy &mdash; $20",
+        "options": [
+          {
+            "label": "Color",
+            "values": [
+              "Black",
+              "White"
+            ]
+          },
+          {
+            "label": "Size",
+            "values": [
+              "Small",
+              "Medium",
+              "Large",
+              "XL",
+              "2XL",
+              "3XL",
+              "4XL"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Family Hoodie",
+        "price": "$45",
+        "priceNote": "+ shipping",
+        "fine": "Black only. Sizes S to 4XL.",
+        "img": "assets/img/hoodie.jpg",
+        "alt": "Benjamin Flow$ Family hoodie in black.",
+        "buttonId": "XFPJQY57Y3RCL",
+        "buyLabel": "Buy &mdash; $45",
+        "options": [
+          {
+            "label": "Size",
+            "values": [
+              "Small",
+              "Medium",
+              "Large",
+              "XL",
+              "2XL",
+              "3XL",
+              "4XL"
+            ]
+          }
+        ]
+      }
+    ],
+    "noteBar": "<b>Shipping is calculated at checkout.</b> Card payments run through the label's own PayPal. No account required &mdash; a card works. Sizes run up to 4XL on both pieces."
+  },
+  "members": {
+    "eyebrow": "IV &mdash; Members Only",
+    "headA": "The CD is ",
+    "headEm": "the door.",
+    "lede": "Not a download code. A disc. Tap it to your phone and the room opens: the new album in full, the videos that will not go anywhere else, and the part of this label the public never sees. It stays behind that door until the pressing is gone. Then, and only then, it goes wide.",
+    "crest": "Black &amp; White Empire",
+    "crestEm": "VIP Access",
+    "status": "Members only &middot; first pressing",
+    "doorBtn": "Get the Card",
+    "note": "Everything on this page is already out &mdash; the videos, the singles, the album. What is behind the door is new, and it streams nowhere. No playlist, no leak, no link to pass around. When the pressing is gone, that changes.",
+    "cardRole": "The card",
+    "cardTitle": "Reserve one",
+    "cardFine": "Reserve here and the label comes back to you with the price and the ship date. Nothing is charged on this page.",
+    "steps": [
+      {
+        "n": "01",
+        "t": "You get the card",
+        "p": "A mini NFC disc, Black &amp; White Empire, members only. Small enough for a keyring."
+      },
+      {
+        "n": "02",
+        "t": "You tap it",
+        "p": "One tap opens the room on your phone. No app store, no password to lose."
+      },
+      {
+        "n": "03",
+        "t": "You get the new album",
+        "p": "Thirty tracks, the visuals, and the behind-the-scenes that never hit a platform."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "VI &mdash; The Line",
+    "headA": "Say ",
+    "headEm": "something.",
+    "lede": "Booking, press, features, the VIP card, the shop, anything else. One inbox, read by the people who run the label.",
+    "email": "contact@blackandwhiteempire.com",
+    "links": [
+      {
+        "k": "YouTube",
+        "v": "BlackWhiteEmpire &nearr;",
+        "href": "https://www.youtube.com/@BlackWhiteEmpire"
+      },
+      {
+        "k": "Facebook",
+        "v": "blackandwhiteempire &nearr;",
+        "href": "https://www.facebook.com/blackandwhiteempire/"
+      },
+      {
+        "k": "VIP card",
+        "v": "Ask about the pressing",
+        "href": "mailto:contact@blackandwhiteempire.com?subject=VIP%20card"
+      }
+    ],
+    "archive": [
+      {
+        "img": "assets/img/archive-banner.jpg",
+        "alt": "An archive banner from the label's first website.",
+        "cap": "Archive &middot; 2018"
+      },
+      {
+        "img": "assets/img/slitface.jpg",
+        "alt": "Slitface Bandit, from the label's early artwork.",
+        "cap": "Archive artwork &middot; Slitface"
+      },
+      {
+        "img": "assets/img/keonna.jpg",
+        "alt": "Keonna Sharett Long, editorial portraits.",
+        "cap": "Editorial &middot; Keonna"
+      },
+      {
+        "img": "assets/img/ben.jpg",
+        "alt": "Benjamin Flow$, label artwork.",
+        "cap": "Editorial &middot; Benjamin Flow$"
+      }
+    ]
+  }
+}
